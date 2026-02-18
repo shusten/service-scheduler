@@ -1,0 +1,11 @@
+/target/
+*.log
+*.tmp
+*.swp
+*.swo
+*.iml
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
